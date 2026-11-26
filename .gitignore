@@ -1,0 +1,12 @@
+dataset/
+Urban2026/
+models/**/*.pth
+*.pth
+*.npy
+tb_log/
+*.log
+__pycache__/
+*.py[cod]
+.vscode/
+track_output
+track_output_submission.csv
